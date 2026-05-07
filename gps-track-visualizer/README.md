@@ -22,7 +22,7 @@ Built as a portfolio project exploring geospatial data visualization — relevan
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/gps-track-visualizer.git
+git clone https://github.com/adilnawazkhan/gps-track-visualizer.git
 cd gps-track-visualizer
 
 # Install dependencies
